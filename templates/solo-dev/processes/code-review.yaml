@@ -1,0 +1,27 @@
+process_id: code-review
+name: Self-Review Checklist
+description: Structured self-review process for solo developers. Compensates for the absence of peer reviewers by providing a systematic checklist that catches common issues before code reaches main.
+category: engineering
+trigger: Before merging any branch to main or before any release
+steps:
+  - name: Diff review
+    description: Read the full diff as if reviewing someone else's code. Look for unintended changes, debug statements, hardcoded values, and commented-out code.
+    responsible: solo-developer
+  - name: Test coverage check
+    description: Verify that new functionality has corresponding tests. Run the full test suite and confirm no regressions. Check edge cases explicitly.
+    responsible: solo-developer
+  - name: Architecture consistency
+    description: Confirm the changes follow existing patterns in the codebase. Check that new modules are placed correctly, naming conventions are followed, and abstractions are consistent.
+    responsible: solo-developer
+  - name: Documentation check
+    description: Verify that public functions have docstrings, complex logic has inline comments explaining why (not what), and any user-facing changes are reflected in documentation.
+    responsible: solo-developer
+  - name: Security scan
+    description: Check for hardcoded secrets, SQL injection vectors, unvalidated inputs, and exposed error details. Verify dependencies are up to date.
+    responsible: solo-developer
+  - name: Decision capture
+    description: If the change involved architectural decisions or significant tradeoffs, log a DecisionRecord explaining the choice and alternatives considered.
+    responsible: solo-developer
+governance_mode: governed
+applicable_archetypes: []
+version: "1.0.0"

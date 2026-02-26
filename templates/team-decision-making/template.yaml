@@ -1,0 +1,16 @@
+name: team-decision-making
+version: "1.0.0"
+description: "Governance templates for team decision processes. Structured facilitation with devil's advocate challenges, decision records, and retrospectives."
+author: considra
+tags: [team, decision-making, facilitation, retrospective, governance, structured]
+requires_considra: ">=0.1.0"
+governance:
+  authority_weight: 0.8
+  constraints:
+    - "All significant decisions must produce a DecisionRecord with rationale"
+    - "Devil's advocate review is required for decisions rated high-impact"
+    - "Retrospectives must be scheduled within one week of decision outcomes"
+contents:
+  personas: 2
+  processes: 2
+  fleet_plans: 1

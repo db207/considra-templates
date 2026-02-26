@@ -1,0 +1,24 @@
+process_id: decision-making
+name: Startup Decision Making
+description: Lightweight decision-making process for early-stage startups. Prevents ad-hoc decisions while maintaining the speed needed for iteration. Uses a two-tier system based on reversibility.
+category: governance
+trigger: Any decision affecting product direction, resource allocation, hiring, or partnerships
+steps:
+  - name: Classify reversibility
+    description: Determine if the decision is easily reversible (Type 2) or difficult to reverse (Type 1). Type 2 decisions should be made quickly by the founder. Type 1 decisions require advisor input.
+    responsible: founder
+  - name: Gather context
+    description: Pull relevant beliefs, prior decisions, and vault knowledge. Ensure the decision is not contradicting existing doctrine without acknowledgment.
+    responsible: founder
+  - name: Advisor consultation
+    description: For Type 1 decisions only. Present the options with tradeoffs to the advisor persona. Capture their perspective and challenges.
+    responsible: advisor
+  - name: Decide and record
+    description: Make the decision and log a DecisionRecord including rationale, alternatives considered, expected outcomes, and reversibility classification.
+    responsible: founder
+  - name: Set review trigger
+    description: Define when this decision should be reviewed. For Type 2, review if metrics change. For Type 1, schedule a formal review within 30 days.
+    responsible: founder
+governance_mode: governed
+applicable_archetypes: [product_company]
+version: "1.0.0"

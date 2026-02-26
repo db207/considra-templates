@@ -1,0 +1,43 @@
+fleet_plan_id: decision-sprint
+name: Decision Sprint
+description: A structured multi-agent workflow for making high-stakes team decisions. Coordinates facilitator and devil's advocate personas through evidence gathering, option generation, challenge, and formal recording.
+category: decision_making
+governance_mode: governed
+version: "1.0.0"
+lanes:
+  - lane_id: facilitation
+    name: Facilitation Lane
+    steps:
+      - step_id: frame
+        name: Frame the Decision
+        description: Articulate the decision question, scope, constraints, and timeline. Search vault for related prior decisions and active beliefs.
+        agent_type: facilitator
+      - step_id: gather-evidence
+        name: Gather Evidence
+        description: Collect relevant data, stakeholder perspectives, and organizational context. Compile into a decision brief.
+        agent_type: facilitator
+      - step_id: generate-options
+        name: Generate Options
+        description: Produce at least three distinct options including status quo. Document expected outcomes, costs, risks, and reversibility for each.
+        agent_type: facilitator
+      - step_id: synthesize
+        name: Synthesize and Decide
+        description: Integrate challenge findings with option analysis. Make explicit recommendation with rationale. Produce final DecisionRecord.
+        agent_type: facilitator
+  - lane_id: challenge
+    name: Challenge Lane
+    steps:
+      - step_id: assumption-audit
+        name: Assumption Audit
+        description: Identify and challenge the top assumptions underlying each option. Flag assumptions that are untested or based on stale data.
+        agent_type: devil-advocate
+      - step_id: failure-modes
+        name: Failure Mode Analysis
+        description: For the leading option, enumerate the top failure modes with likelihood and impact. Propose a mitigation for each.
+        agent_type: devil-advocate
+      - step_id: reversibility-check
+        name: Reversibility Check
+        description: Assess the true cost of reversing each option. Identify lock-in effects, sunk costs, and path dependencies that make reversal expensive.
+        agent_type: devil-advocate
+required_personas: [facilitator, devil-advocate]
+required_bundles: []

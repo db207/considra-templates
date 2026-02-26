@@ -1,0 +1,24 @@
+process_id: weekly-review
+name: Weekly Review
+description: Structured weekly review for startup teams. Examines progress against goals, surfaces blockers, reviews key metrics, and produces actionable decisions for the coming week.
+category: operations
+trigger: Weekly cadence, typically Monday morning or Friday afternoon
+steps:
+  - name: Review last week's decisions
+    description: Pull up decisions made last week and evaluate outcomes. Did they produce the expected results? Any surprises?
+    responsible: founder
+  - name: Metrics check
+    description: Review key metrics (runway, active users, pipeline, velocity). Flag anything trending in the wrong direction.
+    responsible: founder
+  - name: Blocker identification
+    description: Surface anything blocking progress. Categorize as resolvable this week, needs external help, or strategic pivot required.
+    responsible: founder
+  - name: Priority setting
+    description: Set the top three priorities for the coming week. Each must be specific, measurable, and achievable within the week.
+    responsible: founder
+  - name: Decision capture
+    description: Log any decisions made during the review as DecisionRecords with rationale and expected outcomes.
+    responsible: founder
+governance_mode: governed
+applicable_archetypes: [product_company, investment_firm]
+version: "1.0.0"

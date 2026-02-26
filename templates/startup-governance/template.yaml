@@ -1,0 +1,15 @@
+name: startup-governance
+version: "1.0.0"
+description: "Governance templates for early-stage startups. Balances speed with accountability through lightweight decision-making and weekly review cadences."
+author: considra
+tags: [startup, governance, founder, advisor, decision-making, weekly-review]
+requires_considra: ">=0.1.0"
+governance:
+  authority_weight: 0.7
+  constraints:
+    - "Decisions affecting runway or equity require founder approval"
+    - "Weekly reviews must produce at least one actionable decision record"
+    - "Advisor input is advisory, not binding — founder retains final authority"
+contents:
+  personas: 2
+  processes: 2

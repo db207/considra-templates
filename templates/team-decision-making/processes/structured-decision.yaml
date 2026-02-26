@@ -1,0 +1,27 @@
+process_id: structured-decision
+name: Structured Decision Process
+description: Formal decision-making process using Considra's decision records. Ensures decisions are well-reasoned, alternatives are explored, assumptions are challenged, and outcomes are tracked.
+category: governance
+trigger: Any decision with cross-team impact, significant resource commitment, or difficult reversibility
+steps:
+  - name: Frame the decision
+    description: Clearly articulate what is being decided and why now. Define the decision scope, constraints, and timeline. Write a one-sentence decision question.
+    responsible: facilitator
+  - name: Gather evidence
+    description: Collect relevant data, beliefs, prior decisions, and stakeholder perspectives. Search the vault for related doctrine and historical context.
+    responsible: facilitator
+  - name: Generate options
+    description: Brainstorm at least three distinct options. Include the status quo as an explicit option. For each option, document expected outcomes, costs, risks, and reversibility.
+    responsible: facilitator
+  - name: Devil's advocate review
+    description: Challenge the leading option and all underlying assumptions. Identify the top failure modes and unstated assumptions. Propose mitigations for each risk identified.
+    responsible: devil-advocate
+  - name: Evaluate and decide
+    description: Weigh options against criteria. Make the decision explicitly. Record the rationale, alternatives considered, dissenting views, and conditions under which the decision should be revisited.
+    responsible: facilitator
+  - name: Create decision record
+    description: Log the decision as a formal DecisionRecord in Considra. Include links to supporting evidence, the devil's advocate review, and the evaluation criteria used.
+    responsible: facilitator
+governance_mode: governed
+applicable_archetypes: [product_company, investment_firm, services_firm]
+version: "1.0.0"

@@ -1,0 +1,27 @@
+process_id: release-process
+name: Release Process
+description: Quality gate process for solo developer releases. Ensures each release is tested, documented, and traceable. Prevents the common solo-dev antipattern of shipping directly from a feature branch.
+category: engineering
+trigger: When a set of changes is ready to ship to users or production
+steps:
+  - name: Pre-release checklist
+    description: Confirm all tests pass, linter reports zero errors, and no known critical bugs are open. Verify the build succeeds in a clean environment.
+    responsible: solo-developer
+  - name: Changelog update
+    description: Update CHANGELOG.md with all changes since the last release. Categorize as Added, Changed, Fixed, or Removed. Include migration notes if applicable.
+    responsible: solo-developer
+  - name: Version bump
+    description: Update the version number following semver. Major for breaking changes, minor for new features, patch for bug fixes.
+    responsible: solo-developer
+  - name: Smoke test
+    description: Deploy to staging or run locally in production mode. Verify the critical user paths work end-to-end. Do not rely solely on automated tests.
+    responsible: solo-developer
+  - name: Tag and release
+    description: Create a git tag, push to remote, and trigger the release pipeline. Write release notes summarizing what shipped and why.
+    responsible: solo-developer
+  - name: Post-release verification
+    description: After deployment, verify the production environment is healthy. Check logs for errors. Confirm the release is accessible to users.
+    responsible: solo-developer
+governance_mode: governed
+applicable_archetypes: []
+version: "1.0.0"

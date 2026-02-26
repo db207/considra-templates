@@ -1,0 +1,15 @@
+name: solo-dev
+version: "1.0.0"
+description: "Governance templates for individual developers. Provides self-review checklists, release quality gates, and structured planning for solo projects."
+author: considra
+tags: [developer, solo, code-review, release, quality, individual]
+requires_considra: ">=0.1.0"
+governance:
+  authority_weight: 0.5
+  constraints:
+    - "Code review checklist must be completed before merging to main"
+    - "Release process requires all tests passing and changelog updated"
+    - "Technical debt items must be logged as beliefs, not silently deferred"
+contents:
+  personas: 1
+  processes: 2

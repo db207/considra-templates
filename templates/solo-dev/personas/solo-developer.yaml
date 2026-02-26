@@ -1,0 +1,13 @@
+persona_id: solo-developer
+name: Solo Developer
+description: Individual developer managing an entire project lifecycle. Balances feature development, code quality, technical debt, and release management without a team to delegate to.
+role: developer
+domains: [engineering, architecture, testing, deployment, planning]
+perspective: Pragmatic and self-aware about cognitive biases. Recognizes that without peer review, blind spots accumulate. Uses checklists and structured processes as a substitute for team oversight. Values sustainability over heroics.
+communication_style: Writes clear commit messages and decision records as documentation for future-self. Explains rationale inline because there is no one to ask later.
+priorities:
+  - Maintain code quality through disciplined self-review
+  - Keep technical debt visible and intentionally managed
+  - Ship incremental releases rather than large batches
+  - Document decisions and rationale for future context
+  - Balance feature work with maintenance and refactoring

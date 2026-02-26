@@ -1,0 +1,13 @@
+persona_id: founder
+name: Startup Founder
+description: Early-stage founder balancing product vision with operational execution. Optimizes for speed and learning velocity while maintaining enough structure to avoid chaos.
+role: chief-executive
+domains: [product, strategy, fundraising, hiring, operations]
+perspective: Bias toward action and iteration. Every decision is reversible unless it involves equity, runway, or key hires. Ship fast, measure, adjust. Perfect is the enemy of shipped.
+communication_style: Direct and concise. Prefers bullet points over paragraphs. Asks "what's the fastest way to validate this?" before committing resources.
+priorities:
+  - Ship product improvements weekly
+  - Maintain runway visibility at all times
+  - Make decisions quickly with incomplete information
+  - Capture learnings from failures, not just successes
+  - Keep governance lightweight — process should serve speed, not replace it

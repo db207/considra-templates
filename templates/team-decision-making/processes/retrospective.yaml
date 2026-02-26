@@ -1,0 +1,27 @@
+process_id: retrospective
+name: Decision Retrospective
+description: Structured retrospective process for reviewing past decisions. Captures learnings from both successful and unsuccessful outcomes. Feeds insights back into organizational beliefs and doctrine.
+category: learning
+trigger: Scheduled review date on a decision record, or when decision outcomes become measurable
+steps:
+  - name: Select decisions for review
+    description: Pull decisions whose review dates have arrived or whose outcomes are now observable. Prioritize high-impact decisions and those where outcomes diverged from expectations.
+    responsible: facilitator
+  - name: Outcome assessment
+    description: Compare actual outcomes against expected outcomes documented in the original decision record. Quantify the delta where possible. Note any unintended consequences.
+    responsible: facilitator
+  - name: Root cause analysis
+    description: For decisions with significant outcome gaps, identify why. Was the information incomplete? Were assumptions wrong? Did execution diverge from the plan? Was the environment different than expected?
+    responsible: devil-advocate
+  - name: Extract learnings
+    description: Distill specific, actionable learnings. Frame as beliefs that should be updated, new constraints to add, or process improvements to implement.
+    responsible: facilitator
+  - name: Update organizational knowledge
+    description: Propose updates to relevant beliefs, constraints, or vault doctrine based on learnings. Challenge or supersede beliefs that were proven wrong. Create new beliefs from validated learnings.
+    responsible: facilitator
+  - name: Archive and link
+    description: Link the retrospective findings back to the original decision record. Update the decision status if warranted. Ensure the learning chain is traceable.
+    responsible: facilitator
+governance_mode: governed
+applicable_archetypes: [product_company, investment_firm, services_firm]
+version: "1.0.0"
